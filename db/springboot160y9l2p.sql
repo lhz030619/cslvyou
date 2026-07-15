@@ -16,14 +16,14 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
--- Current Database: `springboot160y9l2p`
+-- Current Database: `cslvyou`
 --
 
-/*!40000 DROP DATABASE IF EXISTS `springboot160y9l2p`*/;
+/*!40000 DROP DATABASE IF EXISTS `cslvyou`*/;
 
-CREATE DATABASE /*!32312 IF NOT EXISTS*/ `springboot160y9l2p` /*!40100 DEFAULT CHARACTER SET utf8mb4 */;
+CREATE DATABASE /*!32312 IF NOT EXISTS*/ `cslvyou` /*!40100 DEFAULT CHARACTER SET utf8mb4 */;
 
-USE `springboot160y9l2p`;
+USE `cslvyou`;
 
 --
 -- Table structure for table `chaoshanjingdian`
